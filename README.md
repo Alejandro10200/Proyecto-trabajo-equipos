@@ -8,6 +8,6 @@
 | ------------------ | ----------------- |
 | Alejandro Pérez            |  Alejandro10200                 |
 |         Eduard Alexandru Patrut           |        eduardpatrut0-oss           |
-|                    |                   |
+|      Alex Álvarez Pérez              |        Alexlewan9           |
 |                    |                   |
 |                    |                   |
