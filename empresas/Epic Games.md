@@ -1,30 +1,4 @@
-Ficha de empresa: [nombre]
-Autor/a: [Eduard Alexandru Patrut]
-Usuario de GitHub: [eduardpatrut0-oss]
 
-1. Datos básicos
-Dato	Información	Fuente
-Nombre de la empresa	[Epic Games]	[Enlace]
-Web oficial	[https://www.epicgames.com/site/home?lang=es-ES]	[Enlace]
-Sede principal: localidad y país	[Cary,Carolina del norte,Estados Unidos]	[Enlace]
-Ámbito de actuación: local, nacional o internacional	[internaciona]	[Enlace]
-Actividad principal	[Videojuegos y Software]	[Enlace]
-Tamaño aproximado, si hay datos públicos	[Aproximadamente son un poco mas de 4.000,no hay ficha de empleados disponible ]	[Enlace]
-2. Presentación de la empresa
-[Epic Games es una empresa que desarolla videojuegos,tecnología gráfica 3D y distribución digital,a diferencia de otras tiendas online por cada compra se lleva 12% y el desarollador un 88% es una de las que mas porcentaje dan a los desarolladores.Tambien ofrecen bastantes juegos gratis que principalmente son de pago en un momento especifico se puede canjear.Y venden juegos exclusivos de terceros así como los suyos propios.Yo lo he elegido debido a que me gusta juegos exclusivos de esta tienda como el Rocket League y el Fortnite.https://www.xataka.com/basics/epic-games-store-que-que-diferencia-como-registrarte-para-obtener-sus-juegos-gratis ]
-
-3. Productos y servicios
-Identifica entre tres y cinco productos o servicios concretos. Explica qué ofrecen y qué necesidad cubren. Una empresa puede dedicarse únicamente a servicios; refleja lo que realmente ofrece. 1.Unreal Engine es el motor gráfico y de creación 3D en tiempo real,sirve para hacer videojuegos, simulaciones, cine y arquitectura.Cubren necesidades como ahorro de desarollo técnico, versatilidad multisectorial, Publicación y audiencia inmediata y Accesibilidad económica
-
-Producto o servicio	Tipo: producto o servicio	¿En qué consiste?	¿Qué necesidad resuelve?	Fuente
-[Fortnite]	[Producto]	[Fortnite es un videojuego multijugador, que trata de un Battel Royal con unos 100 jugadores en un isla y gana quien quede ultimo de la partida.En el juego se utiliza armas y construcción para eliminar a los oponentes.]	[Entretenimiento, competitividad y comunicación]	[https://es.internetmatters.org/advice/apps-and-platforms/online-gaming/fortnite/]
-[Rocket League]	[Producto]	[Es un videojuego de deporte, aunque el deporte es inventado es parecido a un futbol con coches.Cada equipo tiene una porteria si el balon entra, el equipo contrario anota un punto.Los partidos duran 5 minutos y gana quien mas puntos tenga.]	[Entretenimiento, comunicacion y competividad]	[https://help.playvs.com/en/articles/8191891-que-es-rocket-league]
-[Fall Guys]	[Producto]	[Es un videojuego donde hay 60 jugadores y compiten por quien llega al final,donde se encontraran minijuegos en cada ronda donde podran ser eliminados.Hay gran variedad de minijuegos diferentes que tocan aleatoriamente en cada ronda.]	[Entretenimiento, competividad y comunicación.]	[https://www.enter.co/cultura-digital/videojuegos/que-es-fall-guys-y-porque-lo-ves-en-todos-lados/]
-4. Clientes y alcance
-
-[Epic Games ofrece sus productos y servicios de forma internacional a través de internet y atiende principalmente a particulares y a empresas. Por un lado, se dirige a clientes particulares (jugadores de ordenador, consola y móvil de todo el mundo) mediante productos como Fortnite o la Epic Games Store, donde pueden descargar juegos gratis o comprar contenido digital. Por otro lado, atiende a empresas como estudios de videojuegos, productoras de cine o estudios de arquitectura mediante Unreal Engine, permitiéndoles utilizar su motor gráfico para crear sus propios proyectos profesionales. Fuentes: https://www.epicgames.com/site/es-ES/about y https://www.unrealengine.com/es-ES/uses]]
-
-Empresas
 
 # Ficha de empresa: Epic Games
 
